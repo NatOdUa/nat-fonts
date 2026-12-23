@@ -1,0 +1,16 @@
+/* NAT Brand Fonts v8 (GitHub kit — relative paths) */
+@font-face { font-family: "NAT Liquid Vector"; src: url("nat-liquid-vector/NAT_Liquid_Vector_Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "NAT Liquid Vector"; src: url("nat-liquid-vector/NAT_Liquid_Vector_Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NAT Liquid Vector"; src: url("nat-liquid-vector/NAT_Liquid_Vector_Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+
+@font-face { font-family: "NAT Gel Vector"; src: url("nat-gel-vector/NAT_Gel_Vector_Light.woff2") format("woff2"), url("nat-gel-vector/NAT_Gel_Vector_Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: block; }
+@font-face { font-family: "NAT Gel Vector"; src: url("nat-gel-vector/NAT_Gel_Vector_Regular.woff2") format("woff2"), url("nat-gel-vector/NAT_Gel_Vector_Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "NAT Gel Vector"; src: url("nat-gel-vector/NAT_Gel_Vector_Bold.woff2") format("woff2"), url("nat-gel-vector/NAT_Gel_Vector_Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: block; }
+
+.font-nat-liquid, .font-nat-liquid-vector { font-family: "NAT Liquid Vector", "Work Sans", "Nunito", "Segoe UI", system-ui, sans-serif; line-height: 1.2; }
+.font-nat-gel, .font-nat-gel-vector { font-family: "NAT Gel Vector", "Work Sans", "Nunito", "Segoe UI", system-ui, sans-serif; line-height: 1.2; }
+
+/* NAT Sans v1.002 — Firm neo-grotesque body/UI font (SIL OFL 1.1, derived from Roboto Flex) */
+@font-face { font-family: "NAT Sans"; src: url("nat-sans/NATSans-Upright-Variable-Web.woff2") format("woff2-variations"), url("nat-sans/NATSans-Upright-Variable-Web.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "NAT Sans"; src: url("nat-sans/NATSans-Italic-Variable-Web.woff2") format("woff2-variations"), url("nat-sans/NATSans-Italic-Variable-Web.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+.font-nat-sans { font-family: "NAT Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
