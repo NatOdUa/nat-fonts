@@ -2,7 +2,7 @@
 
 Free, self-hostable web & brand typeface families crafted by **[NAT.od.ua Web Engineering Studio](https://nat.od.ua/)** (Odesa, Ukraine).
 
-- **Live Tester & Downloads (EN):** https://nat.od.ua/en/nat-fonts/
+- **Live Tester & Downloads:** https://nat.od.ua/en/nat-fonts/
 - **Українська версія:** https://nat.od.ua/uk/shryfty-nat/
 - **Русская версия:** https://nat.od.ua/shrifty-nat/
 - **NAT Sans Specimen:** https://nat.od.ua/demo/nat-sans/
@@ -13,7 +13,7 @@ Free, self-hostable web & brand typeface families crafted by **[NAT.od.ua Web En
 
 | Family | Role | Format | Size | Cyrillic (RU/UK/BY) | License |
 | --- | --- | --- | --- | --- | --- |
-| **NAT Sans v1.002** | Body & UI neo-grotesque | Variable WOFF2/TTF + Site subset | **41 KB** Site WOFF2 / 72 KB full | Full + **22 GPOS stress anchors** | SIL OFL 1.1 (derived from Roboto Flex) |
+| **NAT Sans v1.002** | Body & UI neo-grotesque | Variable WOFF2/TTF + 18 statics | **41 KB** Site WOFF2 / 72 KB full | Full + **22 GPOS stress anchors** | SIL OFL 1.1 (derived from Roboto Flex) |
 | **NAT Gel Vector** | Rounded display headlines & logos | WOFF2 (19–24 KB) + TTF | 19–24 KB WOFF2 / 32–41 KB TTF | Full RU/UK | Free for web & branding (attribution: NAT.od.ua) |
 | **NAT Liquid Vector** | Expressive promo & poster display | Light / Regular / Bold TTF | 35–43 KB per weight | Full RU/UK | Free for web & branding (attribution: NAT.od.ua) |
 

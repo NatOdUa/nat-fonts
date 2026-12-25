@@ -1,14 +1,80 @@
-/* NAT Brand Fonts v8 (GitHub kit — relative paths) */
-@font-face { font-family: "NAT Liquid Vector"; src: url("nat-liquid-vector/NAT_Liquid_Vector_Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; }
-@font-face { font-family: "NAT Liquid Vector"; src: url("nat-liquid-vector/NAT_Liquid_Vector_Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "NAT Liquid Vector"; src: url("nat-liquid-vector/NAT_Liquid_Vector_Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+/* NAT Brand Fonts v7
+ * 4 семейства (по 3 толщины: 300 Light, 400 Regular, 700 Bold):
+ *   1) "NAT Liquid"        — 3D-цветной гибрид (sbix + OpenType-SVG)
+ *   2) "NAT Gel"           — 3D-цветной гибрид (sbix + OpenType-SVG)
+ *   3) "NAT Liquid Vector" — лёгкий обычный TTF (~35-44 KB, красится любым CSS color/градиентом)
+ *   4) "NAT Gel Vector"    — лёгкий обычный TTF (~32-42 KB, красится любым CSS color/градиентом)
+ */
+
+
+
+@font-face { font-family: "NAT Liquid Vector"; src: url("nat-liquid-vector/NAT_Liquid_Vector_Light.woff2") format("woff2"), url("nat-liquid-vector/NAT_Liquid_Vector_Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "NAT Liquid Vector"; src: url("nat-liquid-vector/NAT_Liquid_Vector_Regular.woff2") format("woff2"), url("nat-liquid-vector/NAT_Liquid_Vector_Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NAT Liquid Vector"; src: url("nat-liquid-vector/NAT_Liquid_Vector_Bold.woff2") format("woff2"), url("nat-liquid-vector/NAT_Liquid_Vector_Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
 
 @font-face { font-family: "NAT Gel Vector"; src: url("nat-gel-vector/NAT_Gel_Vector_Light.woff2") format("woff2"), url("nat-gel-vector/NAT_Gel_Vector_Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: block; }
 @font-face { font-family: "NAT Gel Vector"; src: url("nat-gel-vector/NAT_Gel_Vector_Regular.woff2") format("woff2"), url("nat-gel-vector/NAT_Gel_Vector_Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: block; }
 @font-face { font-family: "NAT Gel Vector"; src: url("nat-gel-vector/NAT_Gel_Vector_Bold.woff2") format("woff2"), url("nat-gel-vector/NAT_Gel_Vector_Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: block; }
 
-.font-nat-liquid, .font-nat-liquid-vector { font-family: "NAT Liquid Vector", "Work Sans", "Nunito", "Segoe UI", system-ui, sans-serif; line-height: 1.2; }
-.font-nat-gel, .font-nat-gel-vector { font-family: "NAT Gel Vector", "Work Sans", "Nunito", "Segoe UI", system-ui, sans-serif; line-height: 1.2; }
+.font-nat-liquid { font-family: "NAT Liquid Vector", "Work Sans", "Nunito", "Segoe UI", system-ui, sans-serif; line-height: 1.2; }
+.font-nat-gel { font-family: "NAT Gel Vector", "Work Sans", "Nunito", "Segoe UI", system-ui, sans-serif; line-height: 1.2; }
+.font-nat-liquid-vector { font-family: "NAT Liquid Vector", "Work Sans", "Nunito", "Segoe UI", system-ui, sans-serif; line-height: 1.2; }
+.font-nat-gel-vector { font-family: "NAT Gel Vector", "Work Sans", "Nunito", "Segoe UI", system-ui, sans-serif; line-height: 1.2; }
+
+.nat-3d-halloween { filter: hue-rotate(78deg) saturate(1.4); }
+.nat-3d-newyear   { filter: hue-rotate(-26deg) saturate(1.45); }
+.nat-3d-ice       { filter: hue-rotate(175deg) saturate(1.15); }
+
+/* Безопасные fallback-цвета для старых браузеров без background-clip: text */
+.nat-fx-slime       { color: #84cc16; }
+.nat-fx-newyear-red { color: #ef4444; }
+.nat-fx-candy       { color: #ef4444; }
+.nat-fx-snowcap     { color: #ef4444; }
+.nat-fx-ice         { color: #38bdf8; }
+.nat-fx-brand       { color: #5767fb; }
+.nat-fx-orange      { color: #fb923c; }
+.nat-fx-multi       { color: #5767fb; }
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .nat-fx-slime {
+    background: linear-gradient(180deg, #ecfccb 0%, #84cc16 38%, #15803d 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 3px 10px rgba(132, 204, 22, 0.35));
+  }
+  .nat-fx-newyear-red {
+    background: linear-gradient(180deg, #fecaca 0%, #ef4444 45%, #991b1b 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 3px 8px rgba(239, 68, 68, 0.35));
+  }
+  .nat-fx-candy {
+    background: repeating-linear-gradient(-45deg, #ef4444 0 11px, #ffffff 11px 22px);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.4));
+  }
+  .nat-fx-snowcap {
+    background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 36%, #ef4444 42%, #b91c1c 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.35));
+  }
+  .nat-fx-ice {
+    background: linear-gradient(180deg, #ffffff 0%, #7dd3fc 45%, #0284c7 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    filter: drop-shadow(0 3px 8px rgba(56, 189, 248, 0.35));
+  }
+  .nat-fx-brand {
+    background: linear-gradient(135deg, #a5b4fc 0%, #5767fb 50%, #4338ca 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .nat-fx-orange {
+    background: linear-gradient(180deg, #fde047 0%, #fb923c 48%, #ea580c 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .nat-fx-multi {
+    background: linear-gradient(135deg, #4353e8 0%, #8a56ff 52%, #ff7c34 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+}
+
 
 /* NAT Sans v1.002 — Firm neo-grotesque body/UI font (SIL OFL 1.1, derived from Roboto Flex) */
 @font-face { font-family: "NAT Sans"; src: url("nat-sans/NATSans-Upright-Variable-Web.woff2") format("woff2-variations"), url("nat-sans/NATSans-Upright-Variable-Web.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }

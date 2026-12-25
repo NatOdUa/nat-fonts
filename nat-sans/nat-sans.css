@@ -1,0 +1,25 @@
+/* NAT Sans v1.002 — Custom neo-grotesque by NAT.od.ua (SIL OFL 1.1, derived from Roboto Flex) */
+@font-face {
+  font-family: 'NAT Sans';
+  src: url('NATSans-Upright-Variable-Web.woff2') format('woff2-variations'),
+       url('NATSans-Upright-Variable-Web.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'NAT Sans';
+  src: url('NATSans-Italic-Variable-Web.woff2') format('woff2-variations'),
+       url('NATSans-Italic-Variable-Web.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'NAT Sans Var';
+  src: url('NATSans-Variable.woff2') format('woff2-variations'),
+       url('NATSans-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: oblique 0deg 10deg;
+  font-display: swap;
+}
