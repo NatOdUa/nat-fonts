@@ -11,13 +11,19 @@ Free, self-hostable web & brand typeface families crafted by **[NAT.od.ua Web En
 
 ## Included Families
 
-| Family | Role | Format | Size | Cyrillic (RU/UK/BY) | License |
+| Family | Role | Format | Size | Cyrillic & Pan-EU Latin | License |
 | --- | --- | --- | --- | --- | --- |
-| **NAT Sans v1.002** | Body & UI neo-grotesque | Variable WOFF2/TTF + 18 statics | **41 KB** Site WOFF2 / 72 KB full | Full + **22 GPOS stress anchors** | SIL OFL 1.1 (derived from Roboto Flex) |
-| **NAT Gel Vector** | Rounded display headlines & logos | WOFF2 (19–24 KB) + TTF | 19–24 KB WOFF2 / 32–41 KB TTF | Full RU/UK | Free for web & branding (attribution: NAT.od.ua) |
-| **NAT Liquid Vector** | Expressive promo & poster display | Light / Regular / Bold TTF | 35–43 KB per weight | Full RU/UK | Free for web & branding (attribution: NAT.od.ua) |
+| **NAT Sans v1.003** | Body & UI neo-grotesque | Variable WOFF2/TTF | **47–50 KB** Site WOFF2 / 72–76 KB full | RU/UK/BY + **DE/PL/CS/RO/ES/FR** (`515` glyphs) + **22 GPOS stress anchors** | SIL OFL 1.1 (derived from Roboto Flex) |
+| **NAT Gel Vector** | Rounded display headlines & logos | WOFF2 (23–42 KB) + TTF | 23–42 KB WOFF2 (`278` glyphs) | RU/UK + **DE/PL/CS/RO/ES/FR** | Free for web & branding (attribution: NAT.od.ua) |
+| **NAT Liquid Vector** | Expressive promo & poster display | Light / Regular / Bold WOFF2/TTF | 25–43 KB WOFF2 (`278` glyphs) | RU/UK + **DE/PL/CS/RO/ES/FR** | Free for web & branding (attribution: NAT.od.ua) |
 
-## Highlights of NAT Sans v1.002
+## Pan-EU Latin Extended Support (v9)
+All three families (`NAT Sans` Site WOFF2, `NAT Gel Vector`, `NAT Liquid Vector`) include native vector glyphs for:
+- **German (DACH):** `Ä Ö Ü ä ö ü ß ẞ §`
+- **Polish:** `Ą Ć Ę Ł Ń Ó Ś Ź Ż ą ć ę ł ń ó ś ź ż`
+- **Czech / Romanian / Spanish / French:** `¡ ¿ Č Ď Ě Ň Ř Š Ť Ů Ý Ž č ď ě ň ř š ť ů ý ž Ă Â Î Ș Ț ă â î ș ț À È Ì Ò Ù â ê î ô û ç Ñ ñ`
+
+## Highlights of NAT Sans v1.003
 - Harmonized Cyrillic-Latin parametric DNA (`wdth=115`, `XTRA=482`, `YTLC=530`, `YTUC=724`, `YOPQ=86`, `XOPQ=98`).
 - Native **Upright + Italic** Variable Web WOFF2s (0% faux-oblique on `<em>`/`<i>`).
 - **22 custom `GPOS MarkBasePos` anchors** so Cyrillic stress marks (`а́ о́ у́ е́ и́`) and NFD Ukrainian (`Київ`, `Україна`) render dead-center.
